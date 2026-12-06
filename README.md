@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ma.cyou"><b>ma.cyou</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://me.ma.cyou">CV</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://projects.ma.cyou">projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pocketcam.ma.cyou/">pocketcam</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://chat.ma.cyou">chat</a>
+  <a href="https://ma.cyou"><b>ma.cyou</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://me.ma.cyou">CV</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://projects.ma.cyou">projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pocketcam.ma.cyou/">pocketcam</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://pulse.ma.cyou">mapulse</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://chat.ma.cyou">chat</a>
 </p>
 
 <br />
@@ -44,27 +44,36 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://pulse.ma.cyou">Mapulse</a></h3>
+      <p>Lightweight Rust hardware monitor for Windows, with temps, fans that spin at real speed, CPU, GPU, RAM, network, disk and UPS status. Uses about 0.4% of one CPU thread and does zero work when hidden in the tray.</p>
+      <p><code>Windows</code> <code>Rust</code></p>
+      <p><a href="https://pulse.ma.cyou">Website</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://projects.ma.cyou/p/db-configs">db-configs</a></h3>
       <p>One workspace for several PostgreSQL databases, with a guarded edit mode and session rollback.</p>
       <p><code>PostgreSQL</code> <code>FastAPI</code> <code>React</code> <code>Nginx</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://projects.ma.cyou/p/redis-grafana">redis-grafana</a></h3>
       <p>Telemetry pipeline from a TCP source into Redis TimeSeries and Grafana dashboards.</p>
       <p><code>Redis</code> <code>Grafana</code> <code>Flask</code> <code>React</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://projects.ma.cyou/p/db-plots">db-plots</a></h3>
       <p>Interactive time-series charts from PostgreSQL channels, with timezone-aware ranges.</p>
       <p><code>PostgreSQL</code> <code>React</code> <code>Plotly</code> <code>TypeScript</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://projects.ma.cyou/p/reverse-proxy">Reverse proxy &amp; control plane</a></h3>
       <p>Go control plane for an Oracle Cloud host, with Caddy terminating TLS and routing HTTP, TCP, and UDP.</p>
       <p><code>Go</code> <code>Caddy</code> <code>TimescaleDB</code> <code>OCI</code></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -86,8 +95,8 @@
     <td><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cflask%2Cgo&theme=dark" />
-        <img height="40" alt="Python, FastAPI, Flask, Go" src="https://skillicons.dev/icons?i=py%2Cfastapi%2Cflask%2Cgo&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cflask%2Cgo%2Crust&theme=dark" />
+        <img height="40" alt="Python, FastAPI, Flask, Go, Rust" src="https://skillicons.dev/icons?i=py%2Cfastapi%2Cflask%2Cgo%2Crust&theme=light" />
       </picture>
       &nbsp;<code>WebRTC</code>
     </td>
