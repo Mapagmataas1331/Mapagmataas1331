@@ -25,60 +25,6 @@
 
 <br />
 
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://chat.ma.cyou">chat.ma.cyou</a></h3>
-      <p>Invite-only messenger for direct and small group chats. Messages and files are encrypted in the browser before they leave the device.</p>
-      <p><code>React</code> <code>Go</code> <code>WebRTC</code></p>
-      <p><a href="https://chat.ma.cyou">Open</a> · <a href="https://projects.ma.cyou/p/chat">Write-up</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://pocketcam.ma.cyou/">PocketCam</a></h3>
-      <p>Turns a phone browser into a Windows webcam on the same Wi-Fi, with nothing to install on the phone.</p>
-      <p><code>Windows</code> <code>WebRTC</code> <code>H.264</code></p>
-      <p><a href="https://pocketcam.ma.cyou/">Website</a> · <a href="https://github.com/Mapagmataas1331/PocketCam">GitHub</a> · <a href="https://projects.ma.cyou/p/pocketcam">Write-up</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://pulse.ma.cyou">Mapulse</a></h3>
-      <p>Lightweight Rust hardware monitor for Windows, with temps, fans that spin at real speed, CPU, GPU, RAM, network, disk and UPS status. Uses about 0.4% of one CPU thread and does zero work when hidden in the tray.</p>
-      <p><code>Windows</code> <code>Rust</code></p>
-      <p><a href="https://pulse.ma.cyou">Website</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://projects.ma.cyou/p/db-configs">db-configs</a></h3>
-      <p>One workspace for several PostgreSQL databases, with a guarded edit mode and session rollback.</p>
-      <p><code>PostgreSQL</code> <code>FastAPI</code> <code>React</code> <code>Nginx</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://projects.ma.cyou/p/redis-grafana">redis-grafana</a></h3>
-      <p>Telemetry pipeline from a TCP source into Redis TimeSeries and Grafana dashboards.</p>
-      <p><code>Redis</code> <code>Grafana</code> <code>Flask</code> <code>React</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://projects.ma.cyou/p/db-plots">db-plots</a></h3>
-      <p>Interactive time-series charts from PostgreSQL channels, with timezone-aware ranges.</p>
-      <p><code>PostgreSQL</code> <code>React</code> <code>Plotly</code> <code>TypeScript</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://projects.ma.cyou/p/reverse-proxy">Reverse proxy &amp; control plane</a></h3>
-      <p>Go control plane for an Oracle Cloud host, with Caddy terminating TLS and routing HTTP, TCP, and UDP.</p>
-      <p><code>Go</code> <code>Caddy</code> <code>TimescaleDB</code> <code>OCI</code></p>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</table>
-
-<p align="center"><sub>More write-ups on <a href="https://projects.ma.cyou">projects.ma.cyou</a></sub></p>
-
 ## Stack
 
 <table>
@@ -122,39 +68,6 @@
     </td>
   </tr>
 </table>
-
-## GitHub
-
-<p align="center">
-  <a href="https://github.com/Mapagmataas1331?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Mapagmataas1331&show_icons=true&hide_border=true&custom_title=GitHub%20stats&title_color=8fa2e6&icon_color=8b7cf6&text_color=c8cce0&ring_color=8b7cf6&bg_color=161b22" />
-      <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Mapagmataas1331&show_icons=true&hide_border=true&custom_title=GitHub%20stats&title_color=3f63c7&icon_color=4c5fd5&text_color=1f2328&ring_color=4c5fd5&bg_color=f6f8fa" />
-    </picture>
-  </a>
-  <a href="https://github.com/Mapagmataas1331?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mapagmataas1331&layout=compact&langs_count=8&hide_border=true&title_color=8fa2e6&text_color=c8cce0&bg_color=161b22" />
-      <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mapagmataas1331&layout=compact&langs_count=8&hide_border=true&title_color=3f63c7&text_color=1f2328&bg_color=f6f8fa" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Mapagmataas1331&hide_border=true&background=161B22&ring=8B7CF6&fire=8FA2E6&currStreakNum=F3F5FF&currStreakLabel=8FA2E6&sideNums=F3F5FF&sideLabels=C8CCE0&dates=8B93B0&stroke=30363D" />
-    <img height="165" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Mapagmataas1331&hide_border=true&background=F6F8FA&ring=4C5FD5&fire=3F63C7&currStreakNum=1F2328&currStreakLabel=3F63C7&sideNums=1F2328&sideLabels=59636E&dates=59636E&stroke=D0D7DE" />
-  </picture>
-</p>
-
-<details>
-<summary>Older widgets</summary>
-
-<p align="center">
-  <a href="https://github.com/Mapagmataas1331"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=mapagmataas1331&label=Profile+views&color=6e6a86" /></a>
-</p>
-
-</details>
 
 ## Contact
 
